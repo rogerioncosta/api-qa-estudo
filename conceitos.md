@@ -28,6 +28,8 @@ O terminal vai rodar passo a passo
 - WORKDIR /app, CMD ["sh"]) 
 - e, ao final, a imagem api-qa-manual vai aparecer na aba Images do Docker Desktop.
 
+O Dockerfile só é necessário quando você vai criar uma imagem nova do zero (docker build), como você fez para a sua imagem api-qa-manual.
+
 *Passo 2:* Subir um Contêiner a partir dessa Imagem (com a pasta espelhada)
 Agora que a imagem existe, vamos criar e iniciar um contêiner a partir dela, ligando sua pasta local do Windows ao /app dentro do contêiner:
 
